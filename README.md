@@ -8,8 +8,13 @@
 
 | Depo | Konu | Araçlar |
 |---|---|---|
-| [phys-math-porn](https://github.com/themakinaci/phys-math-porn) | Matematik ve fizik problemlerinin çözümleri, görselleri ve animasyonları | Python, Julia, Lean |
+| [math-physics](https://github.com/themakinaci/math-physics) | Matematik ve fizik problemlerinin çözümleri, görselleri ve animasyonları | Python, Julia, Lean |
+
+## Lisans
+
+Bu profil [CC BY 4.0](LICENSE.md) lisanslıdır. Her deponun lisansı kendi klasöründedir; hepsinde koşul atıftır (themakinaci).
+
 
 ---
 
-Engineering analyses (CFD, FEA) and worked math and physics problems. Documentation is in Turkish with short English summaries.
+Engineering analyses (CFD, FEA) and worked math and physics problems. Documentation is in Turkish with short English summaries. License: CC BY 4.0; each repository states its own license, all require attribution to themakinaci.
