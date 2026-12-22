@@ -21,21 +21,40 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 <sub>C (MuJoCo), Python</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/themakinaci/math-physics/tree/main/mathematics/calculus/oxford-mat-2013-q3"><img src="https://raw.githubusercontent.com/themakinaci/math-physics/main/mathematics/calculus/oxford-mat-2013-q3/output/oxford-mat-2013-q3.png" alt="Kübik eğrinin altındaki alan"></a>
-<br><b>Biçimsel ispat</b><br>
-Oxford MAT sorularının ve Cebrail'in Borusu'nun sonuçları Lean 4 ve Mathlib ile ispatlanır; CI her değişiklikte ispatları derler ve eksik adım (sorry) bırakılmadığını denetler.<br>
-<sub>Lean 4, Python, Julia</sub>
+<a href="https://github.com/themakinaci/math-physics/tree/main/physics/astrophysics/ipho-2024-q3"><img src="https://raw.githubusercontent.com/themakinaci/math-physics/main/physics/astrophysics/ipho-2024-q3/output/ipho-2024-q3.png" alt="Kara dul pulsarı"></a>
+<br><b>Kara dul pulsarı: yörünge ve kararlılık</b><br>
+IPhO 2024 Teori 3: ikili sistemin dinamiği ve yıldızın kararlılığı. Lean 4 ispatlarını CI her değişiklikte derler ve eksik adım (sorry) bırakılmadığını denetler.<br>
+<sub>Python, Lean 4</sub>
 </td>
 </tr>
 </table>
 
-## Depolar
+## Çalışmalar
 
-| Depo | Konu | Araçlar |
+### Dinamik ve kararlılık
+
+| Çalışma | Konu | Araçlar |
 |---|---|---|
-| [naca63-012-wing-cfd-fea](https://github.com/themakinaci/naca63-012-wing-cfd-fea) | NACA 63-012 dikdörtgen kanat: 3B akış analizi, mesh bağımsızlığı, basınçla yapısal analiz | Ansys Fluent, Ansys Mechanical, XFLR5 |
-| [math-physics](https://github.com/themakinaci/math-physics) | Matematik ve fizik problemlerinin çözümleri, görselleri, animasyonları ve ispatları | Python, Julia, Lean 4, C (MuJoCo) |
-| [xyzeksen-site](https://github.com/themakinaci/xyzeksen-site) | XYZ Eksen bağlantı sayfası ([xyzeksen.com](https://xyzeksen.com)) | HTML, CSS |
+| [Bardakta zar](https://github.com/themakinaci/math-physics/tree/main/physics/dynamics/dice-predictability) | Rijit cisim dinamiği, başlangıç koşuluna duyarlılık | C (MuJoCo), Python |
+| [Kara dul pulsarı](https://github.com/themakinaci/math-physics/tree/main/physics/astrophysics/ipho-2024-q3) | Yörünge dinamiği, yıldız kararlılığı | Python, Lean 4 |
+
+### Mühendislik analizleri
+
+| Çalışma | Konu | Araçlar |
+|---|---|---|
+| [NACA 63-012 kanat](https://github.com/themakinaci/naca63-012-wing-cfd-fea) | 3B akış analizi, mesh bağımsızlığı, basınçla yapısal analiz | Ansys Fluent, Ansys Mechanical, XFLR5 |
+
+### Seçme problemler
+
+| Çalışma | Konu | Araçlar |
+|---|---|---|
+| [Cebrail'in Borusu](https://github.com/themakinaci/math-physics/tree/main/mathematics/calculus/gabriels-horn) | Analiz | Python, Julia, Lean 4 |
+| [Oxford MAT soruları](https://github.com/themakinaci/math-physics#üniversite-giriş-sınavlarından) | Kombinatorik, analiz, mantık | Python, Lean 4 |
+| [Johnson teoremi](https://github.com/themakinaci/math-physics/tree/main/mathematics/geometry/johnson-theorem) | Geometri | Python |
+| [Barnsley eğreltiotu](https://github.com/themakinaci/math-physics/tree/main/mathematics/fractals/barnsley-fern) | Fraktallar | Python |
+| [Vogel modeli](https://github.com/themakinaci/math-physics/tree/main/mathematics/phyllotaxis/vogel-model) | Fillotaksi | Python |
+
+Matematik ve fizik çalışmalarının tamamı [math-physics](https://github.com/themakinaci/math-physics) deposundadır. XYZ Eksen bağlantı sayfası: [xyzeksen.com](https://xyzeksen.com), kaynağı [xyzeksen-site](https://github.com/themakinaci/xyzeksen-site).
 
 ## Lisans
 
