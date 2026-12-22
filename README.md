@@ -1,13 +1,19 @@
 # themakinaci
 
-Computational engineering and mathematics with an aerospace focus: CFD and FEA, rigid-body dynamics and statistics, formal proofs in Lean 4. Every result is scripted, reproducible and openly licensed.
+Fizik, daha çok nükleer fizik meraklısı amatör bir ayı. Akış, ısı ve gerilme analizi, dinamik ve Lean 4 ile biçimsel ispat. Her sonuç betikle üretilir ve açık lisanslıdır.
 
-Havacılık ve uzay odaklı hesaplamalı mühendislik ve matematik: akış ve yapısal analiz, rijit cisim dinamiği ve istatistik, Lean 4 ile biçimsel ispat. Her sonuç betikle üretilir, yeniden üretilebilir ve açık lisanslıdır.
+An amateur bear with a taste for physics, mostly nuclear. Flow, heat and stress analysis, dynamics, and formal proofs in Lean 4. Every result is scripted and openly licensed.
 
 ## Öne çıkanlar / Highlights
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/themakinaci/fuel-rod-thermal-stress-fea"><img src="https://raw.githubusercontent.com/themakinaci/fuel-rod-thermal-stress-fea/main/gorsel/ansys_3b_sicaklik.png" alt="Yakıt çubuğunda sıcaklık"></a>
+<br><b>Yakıt çubuğu: sıcaklık ve ısıl gerilme</b><br>
+20 kW/m'de pelet merkezi 934 °C, yüzeyi 486 °C. Pelet 5.5–6.7 kW/m'de çatlamaya başlar. Ansys sonuçları elle çözümle ve 3B modelle karşılaştırıldı.<br>
+<sub>Ansys Mechanical, Python</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/themakinaci/naca63-012-wing-cfd-fea"><img src="https://raw.githubusercontent.com/themakinaci/naca63-012-wing-cfd-fea/main/cfd/gorseller/ince_p_kanat.png" alt="Kanat yüzey basıncı"></a>
 <br><b>Kanat: CFD + FEA</b><br>
@@ -19,12 +25,6 @@ NACA 63-012, Re = 5×10⁵, α = 5°. Üç mesh ile bağımsızlık (orta–ince
 <br><b>Bardakta zar: öngörülebilirlik</b><br>
 Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şiddetli sallamada son yüz, sallamanın başından şans düzeyinde (1/6) tahmin edilir.<br>
 <sub>C (MuJoCo), Python</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/themakinaci/math-physics/tree/main/physics/astrophysics/ipho-2024-q3"><img src="https://raw.githubusercontent.com/themakinaci/math-physics/main/physics/astrophysics/ipho-2024-q3/output/ipho-2024-q3.png" alt="Kara dul pulsarı"></a>
-<br><b>Kara dul pulsarı: yörünge ve kararlılık</b><br>
-IPhO 2024 Teori 3: ikili sistemin dinamiği ve yıldızın kararlılığı. Lean 4 ispatlarını CI her değişiklikte derler ve eksik adım (sorry) bırakılmadığını denetler.<br>
-<sub>Python, Lean 4</sub>
 </td>
 </tr>
 </table>
