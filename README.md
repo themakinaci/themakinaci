@@ -45,6 +45,7 @@ IPhO 2024 Teori 3: ikili sistemin dinamiği ve yıldızın kararlılığı. Lean
 | Çalışma | Konu | Araçlar |
 |---|---|---|
 | [NACA 63-012 kanat](https://github.com/themakinaci/naca63-012-wing-cfd-fea) | 3B akış analizi, mesh bağımsızlığı, basınçla yapısal analiz | Ansys Fluent, Ansys Mechanical, XFLR5 |
+| [Yakıt çubuğu](https://github.com/themakinaci/fuel-rod-thermal-stress-fea) | Sıcaklık ve ısıl gerilme, yakıt peletinin çatladığı güç, elle çözümle doğrulama | Ansys Mechanical, Python |
 
 ### Seçme problemler
 
