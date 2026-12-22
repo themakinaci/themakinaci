@@ -35,6 +35,7 @@ IPhO 2024 Teori 3: ikili sistemin dinamiği ve yıldızın kararlılığı. Lean
 
 | Çalışma | Konu | Araçlar |
 |---|---|---|
+| [Nükleer reaktör tasarımı](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/ipho-2015-q3) | Reaktör fiziği, en küçük hacim, nötronun yavaşlatılması | Python, Lean 4 |
 | [Bardakta zar](https://github.com/themakinaci/math-physics/tree/main/physics/dynamics/dice-predictability) | Rijit cisim dinamiği, başlangıç koşuluna duyarlılık | C (MuJoCo), Python |
 | [Kara dul pulsarı](https://github.com/themakinaci/math-physics/tree/main/physics/astrophysics/ipho-2024-q3) | Yörünge dinamiği, yıldız kararlılığı | Python, Lean 4 |
 
