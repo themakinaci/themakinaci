@@ -8,19 +8,27 @@ An amateur bear with a taste for physics, mostly nuclear. Flow, heat and stress 
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+<a href="https://github.com/themakinaci/reusable-rocket-dynamics"><img src="https://raw.githubusercontent.com/themakinaci/reusable-rocket-dynamics/main/tower-catch/output/tower-catch.png" alt="Starship üst kademesinin kule kollarıyla yakalanması"></a>
+<br><b>Kule kollarıyla yakalama: iniş dinamiği</b><br>
+Starship Flight 16 görüntü kaydından ölçüm: iki motorlu frende kuvvet/ağırlık 1.28, motorlar kapandıktan sonra kollarda en büyük 1.23. En az yakıtlı inişin ispatı ve üç sayısal model.<br>
+<sub>Python, Lean 4</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/themakinaci/fuel-rod-thermal-stress-fea"><img src="https://raw.githubusercontent.com/themakinaci/fuel-rod-thermal-stress-fea/main/gorsel/ansys_3b_sicaklik.png" alt="Yakıt çubuğunda sıcaklık"></a>
 <br><b>Yakıt çubuğu: sıcaklık ve ısıl gerilme</b><br>
 20 kW/m'de pelet merkezi 934 °C, yüzeyi 486 °C. Pelet 5.5–6.7 kW/m'de çatlamaya başlar. Ansys sonuçları elle çözümle ve 3B modelle karşılaştırıldı.<br>
 <sub>Ansys Mechanical, Python</sub>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/themakinaci/naca63-012-wing-cfd-fea"><img src="https://raw.githubusercontent.com/themakinaci/naca63-012-wing-cfd-fea/main/cfd/gorseller/ince_p_kanat.png" alt="Kanat yüzey basıncı"></a>
 <br><b>Kanat: CFD + FEA</b><br>
 NACA 63-012, Re = 5×10⁵, α = 5°. Üç mesh ile bağımsızlık (orta–ince farkı CL'de %0.07), basıncın 2 mm alüminyum kabuğa aktarılması, XFLR5 karşılaştırması.<br>
 <sub>Ansys Fluent, Ansys Mechanical, XFLR5</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/themakinaci/math-physics/tree/main/physics/dynamics/dice-predictability"><img src="https://raw.githubusercontent.com/themakinaci/math-physics/main/physics/dynamics/dice-predictability/output/dice-predictability.png" alt="Bardakta zar"></a>
 <br><b>Bardakta zar: öngörülebilirlik</b><br>
 Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şiddetli sallamada son yüz, sallamanın başından şans düzeyinde (1/6) tahmin edilir.<br>
@@ -31,6 +39,12 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 
 ## Çalışmalar
 
+### Roket dinamiği
+
+| Çalışma | Konu | Araçlar |
+|---|---|---|
+| [Kule kollarıyla yakalama](https://github.com/themakinaci/reusable-rocket-dynamics) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
+
 ### Dinamik ve kararlılık
 
 | Çalışma | Konu | Araçlar |
@@ -38,7 +52,6 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 | [Nükleer reaktör tasarımı](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/ipho-2015-q3) | Reaktör fiziği, en küçük hacim, nötronun yavaşlatılması | Python, Lean 4 |
 | [Nokta reaktör kinetiği](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/point-kinetics) | Gecikmiş nötronlar, kararlılık, ters problem | Python, Lean 4 |
 | [Sıcaklık geri beslemesi](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/temperature-feedback) | Doppler etkisi, reaktör gücünün dengesi, kararlılık ve salınım | Python, Lean 4 |
-| [Kule kollarıyla yakalama](https://github.com/themakinaci/reusable-rocket-dynamics) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
 | [Bardakta zar](https://github.com/themakinaci/math-physics/tree/main/physics/dynamics/dice-predictability) | Rijit cisim dinamiği, başlangıç koşuluna duyarlılık | C (MuJoCo), Python |
 | [Kara dul pulsarı](https://github.com/themakinaci/math-physics/tree/main/physics/astrophysics/ipho-2024-q3) | Yörünge dinamiği, yıldız kararlılığı | Python, Lean 4 |
 
