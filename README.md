@@ -38,7 +38,7 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 | [Nükleer reaktör tasarımı](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/ipho-2015-q3) | Reaktör fiziği, en küçük hacim, nötronun yavaşlatılması | Python, Lean 4 |
 | [Nokta reaktör kinetiği](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/point-kinetics) | Gecikmiş nötronlar, kararlılık, ters problem | Python, Lean 4 |
 | [Sıcaklık geri beslemesi](https://github.com/themakinaci/math-physics/tree/main/physics/nuclear/temperature-feedback) | Doppler etkisi, reaktör gücünün dengesi, kararlılık ve salınım | Python, Lean 4 |
-| [Kule kollarıyla yakalama](https://github.com/themakinaci/math-physics/tree/main/physics/dynamics/tower-catch) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
+| [Kule kollarıyla yakalama](https://github.com/themakinaci/reusable-rocket-dynamics) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
 | [Bardakta zar](https://github.com/themakinaci/math-physics/tree/main/physics/dynamics/dice-predictability) | Rijit cisim dinamiği, başlangıç koşuluna duyarlılık | C (MuJoCo), Python |
 | [Kara dul pulsarı](https://github.com/themakinaci/math-physics/tree/main/physics/astrophysics/ipho-2024-q3) | Yörünge dinamiği, yıldız kararlılığı | Python, Lean 4 |
 
@@ -59,7 +59,7 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 | [Barnsley eğreltiotu](https://github.com/themakinaci/math-physics/tree/main/mathematics/fractals/barnsley-fern) | Fraktallar | Python |
 | [Vogel modeli](https://github.com/themakinaci/math-physics/tree/main/mathematics/phyllotaxis/vogel-model) | Fillotaksi | Python |
 
-Matematik ve fizik çalışmalarının tamamı [math-physics](https://github.com/themakinaci/math-physics) deposundadır. XYZ Eksen bağlantı sayfası: [xyzeksen.com](https://xyzeksen.com), kaynağı [xyzeksen-site](https://github.com/themakinaci/xyzeksen-site).
+Matematik ve fizik problemleri [math-physics](https://github.com/themakinaci/math-physics), roket dinamiği çalışmaları [reusable-rocket-dynamics](https://github.com/themakinaci/reusable-rocket-dynamics) deposundadır. XYZ Eksen bağlantı sayfası: [xyzeksen.com](https://xyzeksen.com), kaynağı [xyzeksen-site](https://github.com/themakinaci/xyzeksen-site).
 
 ## Lisans
 
