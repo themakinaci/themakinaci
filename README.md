@@ -43,7 +43,8 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 
 | Çalışma | Konu | Araçlar |
 |---|---|---|
-| [Kule kollarıyla yakalama](https://github.com/themakinaci/reusable-rocket-dynamics) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
+| [Kule kollarıyla yakalama](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/tower-catch) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
+| [Düşey iniş: gecikme ve geri besleme](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/vertical-landing) | Geç ateşlemenin bedeli, geri beslemenin düzeltebildiği en büyük gecikme | Simulink, Python |
 
 ### Dinamik ve kararlılık
 
