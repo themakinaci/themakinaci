@@ -46,6 +46,7 @@ Rijit cisim benzetimi: 10⁻⁶'lık durum farkı birkaç çarpmada büyür; şi
 | [Kule kollarıyla yakalama](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/tower-catch) | Starship üst kademesinin iniş dinamiği: en az yakıtlı iniş, görüntü analiziyle ölçüm, kol yükü | Python, Lean 4 |
 | [Düşey iniş: gecikme ve geri besleme](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/vertical-landing) | Geç ateşlemenin bedeli, geri beslemenin düzeltebildiği en büyük gecikme | Simulink, Python |
 | [Motorun tepki süresi ve rastgele inişler](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/engine-response) | Tepki süresi, azalan kütle, en düşük itki; örnek hata dağılımlarıyla iniş başarısı | Simulink, MATLAB, Python |
+| [İnişte motor arızası ve yörünge izleme](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/engine-failure) | Tek motor sönerse gereken itki payı, yedek motorun süresi; yatay sapma, rastgele inişler | Simulink, MATLAB, Python |
 | [Gövde etrafında akış](https://github.com/themakinaci/reusable-rocket-dynamics/tree/main/body-aerodynamics) | Silindirden gemi ölçeğine sürükleme; bağımsız çözücü ve yayımlanmış değerlerle karşılaştırma | Ansys Fluent, C, Python |
 
 ### Dinamik ve kararlılık
